@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio for Python, SQL, Snowflake, AWS, risk analytics, financial data pipelines, and enterprise backend systems."
+    />
+    <title>Dev Kumar | Python SQL Developer Portfolio</title>
+    <link rel="preload" href="assets/financial-data-pipeline-hero.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="data-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-copy">
+          <strong>Dev Kumar</strong>
+          <small>Python / SQL / Risk Data</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#systems">Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Python | SQL | Snowflake | AWS | Risk Analytics</p>
+          <h1>Financial data systems that reconcile before they report.</h1>
+          <p class="hero-lede">
+            I build enterprise Python and SQL platforms for high-volume data processing,
+            risk analytics, exposure calculations, and automated delivery. My strongest work
+            sits where pipelines, query plans, data quality, tests, and business-critical reports
+            all need to agree.
+          </p>
+
+          <div class="rotator" aria-live="polite">
+            <span>Currently optimizing</span>
+            <strong id="rotating-text">parallel Python pipelines for financial workloads</strong>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#systems">
+              <span class="button-icon" aria-hidden="true">[+]</span>
+              View Data Map
+            </a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">
+              <span class="button-icon" aria-hidden="true">{ }</span>
+              GitHub
+            </a>
+            <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">
+              <span class="button-icon" aria-hidden="true">01</span>
+              LeetCode
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-tilt>
+          <img
+            src="assets/financial-data-pipeline-hero.png"
+            alt="Abstract financial data pipeline with databases, cloud systems, reconciliation checkpoints, market data curves, and risk controls"
+          />
+          <div class="image-scan" aria-hidden="true"></div>
+          <div class="hero-signal">
+            <span>delivery rhythm</span>
+            <strong>ingest -> validate -> reconcile -> calculate -> publish</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics-band" aria-label="Impact highlights">
+        <article class="metric reveal">
+          <span data-count="60">60</span><small>%</small>
+          <p>batch runtime reduction through multiprocessing and multithreading</p>
+        </article>
+        <article class="metric reveal">
+          <span data-count="5">5</span><small>M+</small>
+          <p>records transformed, validated, and reconciled daily with pandas pipelines</p>
+        </article>
+        <article class="metric reveal">
+          <span data-count="45">45</span><small>%</small>
+          <p>report latency reduction through tuned Snowflake and PostgreSQL queries</p>
+        </article>
+        <article class="metric reveal">
+          <span data-count="90">90</span><small>%+</small>
+          <p>automated pytest and unittest coverage across production services</p>
+        </article>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Data System Map</p>
+          <h2>From market events to trusted risk views.</h2>
+          <p>
+            The systems I build are designed to keep data moving without losing accountability:
+            every transformation has a validation point, every report has an optimized query path,
+            and every release has tests that catch drift before users do.
+          </p>
+        </div>
+
+        <div class="diagram-panel reveal">
+          <svg class="system-diagram" viewBox="0 0 1120 650" role="img" aria-labelledby="diagram-title diagram-desc">
+            <title id="diagram-title">Python SQL financial data architecture</title>
+            <desc id="diagram-desc">
+              Market data and operational inputs move through Python ingestion, pandas validation,
+              SQL warehouse transformations, risk calculations, API publishing, and CI/CD controls.
+            </desc>
+            <defs>
+              <linearGradient id="flow-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#49d6ff" />
+                <stop offset="48%" stop-color="#6df4a2" />
+                <stop offset="100%" stop-color="#ffd166" />
+              </linearGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <rect class="diagram-bg" x="20" y="20" width="1080" height="610" rx="24" />
+
+            <g class="diagram-node">
+              <rect x="62" y="102" width="198" height="96" rx="14" />
+              <text x="88" y="140">Data inputs</text>
+              <text x="88" y="168">market events</text>
+              <text x="88" y="188">operational feeds</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="320" y="102" width="198" height="96" rx="14" />
+              <text x="346" y="140">Python layer</text>
+              <text x="346" y="168">async + pools</text>
+              <text x="346" y="188">pandas checks</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="578" y="102" width="198" height="96" rx="14" />
+              <text x="604" y="140">SQL warehouse</text>
+              <text x="604" y="168">Snowflake</text>
+              <text x="604" y="188">PostgreSQL</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="836" y="102" width="218" height="96" rx="14" />
+              <text x="862" y="140">Risk outputs</text>
+              <text x="862" y="168">exposure + P&amp;L</text>
+              <text x="862" y="188">dashboards + APIs</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="188" y="322" width="220" height="96" rx="14" />
+              <text x="214" y="360">Reconciliation</text>
+              <text x="214" y="388">quality gates</text>
+              <text x="214" y="408">lineage checks</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="468" y="322" width="220" height="96" rx="14" />
+              <text x="494" y="360">Delivery controls</text>
+              <text x="494" y="388">Jenkins + Git</text>
+              <text x="494" y="408">Docker + AWS</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="748" y="322" width="220" height="96" rx="14" />
+              <text x="774" y="360">Test evidence</text>
+              <text x="774" y="388">pytest suites</text>
+              <text x="774" y="408">release signals</text>
+            </g>
+
+            <path class="flow-line" d="M260 150 C282 150 298 150 320 150" />
+            <path class="flow-line" d="M518 150 C540 150 556 150 578 150" />
+            <path class="flow-line" d="M776 150 C798 150 814 150 836 150" />
+            <path class="flow-line" d="M945 198 C938 260 390 248 298 322" />
+            <path class="flow-line" d="M408 370 C432 370 444 370 468 370" />
+            <path class="flow-line" d="M688 370 C714 370 722 370 748 370" />
+            <path class="flow-line return-line" d="M858 418 C840 536 238 526 162 198" />
+
+            <circle class="pulse-dot dot-one" cx="292" cy="150" r="7" />
+            <circle class="pulse-dot dot-two" cx="548" cy="150" r="7" />
+            <circle class="pulse-dot dot-three" cx="812" cy="150" r="7" />
+            <circle class="pulse-dot dot-four" cx="438" cy="370" r="7" />
+            <circle class="pulse-dot dot-five" cx="720" cy="370" r="7" />
+
+            <g class="query-strip">
+              <text x="86" y="522">Query Path</text>
+              <path d="M84 556 L128 556 L144 528 L168 582 L196 538 L226 562 L260 562 L278 538 L318 538 L338 570 L372 570 L394 526 L428 526 L448 560 L498 560 L518 540 L566 540 L584 574 L632 574 L656 526 L708 526 L734 560 L790 560 L816 532 L872 532 L896 578 L948 578 L976 524 L1040 524" />
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="section craft-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Operating Style</p>
+          <h2>Curiosity that ends in a cleaner runbook.</h2>
+          <p>
+            I like the point where a slow report, a mismatched ledger, and a failing test stop being
+            separate problems. The work gets interesting when the pipeline starts explaining itself.
+          </p>
+        </div>
+        <div class="craft-grid">
+          <article class="craft-card reveal">
+            <span>01</span>
+            <h3>Parallelize with proof</h3>
+            <p>Use multiprocessing, multithreading, and async patterns where the workload actually benefits, then measure the change.</p>
+          </article>
+          <article class="craft-card reveal">
+            <span>02</span>
+            <h3>Trust the reconciliation</h3>
+            <p>Design validation, lineage, and exception paths so financial reports can be inspected instead of merely believed.</p>
+          </article>
+          <article class="craft-card reveal">
+            <span>03</span>
+            <h3>Ship with tests</h3>
+            <p>Build pytest, unittest, CI/CD, code review, and monitoring into the rhythm of delivery.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Python, SQL, AWS, and financial data delivery.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span>Mar 2025 - Present</span>
+              <strong>Sprouts AI</strong>
+              <small>Software Engineer (Python/Backend) | Chicago, IL</small>
+            </div>
+            <ul>
+              <li>Engineered enterprise Python applications processing high-volume operational data, cutting batch runtime 60% by parallelizing compute-bound workloads with Python multiprocessing and multithreading.</li>
+              <li>Built pandas-driven data pipelines that transform, validate, and reconcile 5M+ records daily, lifting data-quality pass rates to 99.5% through vectorized cleansing logic.</li>
+              <li>Optimized analytical SQL across Snowflake and PostgreSQL, reducing report latency 45% via tuned queries, partitioning, and materialized views.</li>
+              <li>Deployed services on AWS (ECS, Lambda, S3, RDS) using Jenkins CI/CD and Git, increasing release frequency 3x while sustaining 99.9% uptime.</li>
+              <li>Authored automated pytest/unittest suites at 90%+ coverage, lowering production defects 50% across Agile sprints within a distributed team.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span>Aug 2023 - Mar 2025</span>
+              <strong>Resilience Inc</strong>
+              <small>Software Engineer (Python/Data) | Chicago, IL</small>
+            </div>
+            <ul>
+              <li>Developed enterprise Python services for financial data processing and risk scoring, accelerating exposure calculations 40% with multithreaded I/O and multiprocessing pools.</li>
+              <li>Built pandas/NumPy analytics computing portfolio risk metrics over 2M+ daily records, improving model accuracy 35% via feature engineering and reconciliation.</li>
+              <li>Migrated reporting workloads to Snowflake and authored complex SQL transformations, cutting query cost 30% and enabling self-serve risk dashboards.</li>
+              <li>Hardened delivery with Jenkins, GitLab CI, and Git on AWS, reducing deployment failures 50% and scaling to 500K+ monthly requests with autoscaling.</li>
+              <li>Drove pytest-based test automation and code reviews in Agile ceremonies, raising coverage to 85% and improving release predictability.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span>Apr 2018 - Aug 2023</span>
+              <strong>Tata Steel</strong>
+              <small>Software Engineer (Python/Backend)</small>
+            </div>
+            <ul>
+              <li>Architected enterprise Python and Java financial and risk-management applications on AWS serving 40K+ users, achieving 99.99% uptime and 40% faster API response times.</li>
+              <li>Engineered high-throughput ETL pipelines with Python multiprocessing and pandas, processing millions of transactional records nightly and cutting batch windows 55%.</li>
+              <li>Designed and tuned SQL across Oracle, PostgreSQL, and Snowflake, reducing risk-report runtimes 45% through indexing, partitioning, and query refactoring.</li>
+              <li>Established Jenkins CI/CD, Git workflows, and pytest/JUnit automation, cutting production incidents 50% while leading a 12-person Agile team.</li>
+              <li>Built reconciliation and exposure-monitoring modules for finance stakeholders, improving reporting accuracy and supporting regulatory data needs.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stack-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Toolchain</p>
+          <h2>Designed for data-heavy production systems.</h2>
+        </div>
+        <div class="toolchain reveal" aria-label="Key technical skills">
+          <span>Python 3</span>
+          <span>multithreading</span>
+          <span>multiprocessing</span>
+          <span>asyncio</span>
+          <span>pandas</span>
+          <span>NumPy</span>
+          <span>SQLAlchemy</span>
+          <span>Pydantic</span>
+          <span>FastAPI</span>
+          <span>Flask</span>
+          <span>SQL</span>
+          <span>Snowflake</span>
+          <span>PostgreSQL</span>
+          <span>Oracle</span>
+          <span>AWS</span>
+          <span>Jenkins</span>
+          <span>pytest</span>
+          <span>unittest</span>
+          <span>Docker</span>
+          <span>Kubernetes</span>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Project Lab</p>
+          <h2>Source and demo links for every build.</h2>
+          <p>
+            The project set spans financial analytics, risk monitoring, AI orchestration, systems
+            programming, distributed deployments, mobile apps, and research.
+          </p>
+        </div>
+
+        <div class="project-controls reveal" aria-label="Project filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="finance">Finance</button>
+          <button class="filter-button" type="button" data-filter="ai">AI</button>
+          <button class="filter-button" type="button" data-filter="systems">Systems</button>
+          <button class="filter-button" type="button" data-filter="apps">Apps</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="finance">
+            <span>Python / pandas / SQL</span>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Pipeline ingesting live market data with Python concurrency, pandas transformations, SQL persistence, and financial analytics.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="finance">
+            <span>Risk Monitoring</span>
+            <h3>TradeSentinel</h3>
+            <p>Python/SQL-oriented risk monitoring platform surfacing trade alerts, exposure metrics, and product-ready dashboards.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="finance">
+            <span>Low Latency C++</span>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>Market-data feed handler focused on multicast packet parsing, stream reliability, and low-latency data processing.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>LangGraph</span>
+            <h3>AskMyStore</h3>
+            <p>Graph-orchestrated AI app with stateful tool use, product-query workflows, and deployed full-stack UX.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://ask-my-store.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>LangChain</span>
+            <h3>LangChain Chat with Search</h3>
+            <p>Search-augmented conversational workflow connecting retrieval, tool calls, and response generation.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>Agent Runtime</span>
+            <h3>AgentFlow</h3>
+            <p>Agent orchestration project exploring planning, tool coordination, and controlled execution flows.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>Protocol Tooling</span>
+            <h3>MCP</h3>
+            <p>Model Context Protocol experiments focused on tool boundaries, context exchange, and reliable integrations.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>Research</span>
+            <h3>Comparative Movie Recommendation Study</h3>
+            <p>IEEE-published recommendation-system study with notebook source and improved error-function experimentation.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="systems">
+            <span>Operating Systems</span>
+            <h3>EXPOS - Experimental Operating System</h3>
+            <p>Operating system fundamentals including scheduling, memory management, system calls, and filesystem design.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="systems">
+            <span>Linux Kernel</span>
+            <h3>Linux Character Device Driver</h3>
+            <p>Kernel module with lifecycle handling, ioctl paths, proc debugging, and semaphore-based synchronization.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="systems">
+            <span>Computer Architecture</span>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Processor lab covering instruction flow, datapath design, and hardware/software boundary thinking.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>React</span>
+            <h3>STRANGERS</h3>
+            <p>Frontend application with deployed UX, reusable components, and responsive product interface work.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://strangers-react.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>Product App</span>
+            <h3>HireLoop</h3>
+            <p>Hiring workflow application covering product architecture, interface design, and end-to-end app development.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>Kubernetes</span>
+            <h3>Voting App</h3>
+            <p>Multi-service voting app deployment practice with containers, manifests, and Kubernetes service orchestration.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>iOS</span>
+            <h3>Pitch Perfect</h3>
+            <p>iOS app exploring audio capture, playback effects, stateful UI, and mobile development fundamentals.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>Android</span>
+            <h3>Tic Tac Toe</h3>
+            <p>Android game project focused on interaction state, mobile UI behavior, and classic game logic.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Research And Proof</p>
+          <h2>Published work, repeatable evidence, and finance-grade habits.</h2>
+        </div>
+        <div class="research-grid">
+          <article class="research-card reveal">
+            <span>Publication</span>
+            <h3>IEEE - Comparative Study of Movie Recommendation Systems</h3>
+            <p>Feature engineering and improved error functions on collaborative and content-based recommendation models.</p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+          <article class="research-card reveal">
+            <span>Role Signals</span>
+            <h3>Resilient post-trade data systems need accuracy, scale, and explainability.</h3>
+            <p>
+              My workbench is shaped around those constraints: SQL tuned for business-critical
+              reporting, Python pipelines that can be replayed and tested, cloud deployments with
+              release evidence, and reconciliation paths that give finance stakeholders confidence.
+            </p>
+            <div class="reference-tags" aria-label="Research focus tags">
+              <span>risk analytics</span>
+              <span>data reconciliation</span>
+              <span>clearing workflows</span>
+              <span>settlement reporting</span>
+              <span>CI/CD controls</span>
+              <span>regulatory data</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us talk about Python and SQL systems where accuracy is part of the architecture.</h2>
+          <p>
+            Chicago-based software engineer focused on financial data pipelines, risk analytics,
+            Snowflake SQL, AWS, automated testing, and resilient backend delivery.
+          </p>
+          <div class="contact-links">
+            <a class="button primary" href="mailto:devkumar.dklv@gmail.com">Email Dev</a>
+            <a class="button secondary" href="tel:+13125328223">Call</a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
